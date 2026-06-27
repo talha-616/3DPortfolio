@@ -376,7 +376,7 @@ export default function TalhaPortfolio() {
 
       {/* Sections */}
       <main className="relative z-10 pt-20">
-        <HeroSection refProp={heroRef} email={PROFILE.email} cvPath="/assets/Talha Munawar CV.pdf" />
+        <HeroSection refProp={heroRef} email={PROFILE.email} cvPath="/assets/TalhaMunawarCV.pdf" />
         <AboutSection refProp={aboutRef} />
         <ExperienceSection refProp={experienceRef} />
         <EducationSection refProp={educationRef} />
